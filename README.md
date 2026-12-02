@@ -61,4 +61,3 @@ Conçu par le Dr Baptiste Mazas, endocrinologie, diabétologie et nutrition.
 © 2026 Baptiste Mazas, tous droits réservés. L’outil en ligne est libre d’utilisation pour qualifier vos projets de recherche. Le code, les textes et le design ne peuvent être ni copiés, ni modifiés, ni redistribués, ni exploités commercialement sans mon accord écrit : voir la [licence](LICENSE). Les polices Archivo et Source Serif 4, intégrées à la page, restent sous licence SIL Open Font License (textes dans le dossier `fonts`).
 
 Vous souhaitez développer ce projet avec moi, l’adapter à votre établissement ou obtenir une licence ? Écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/baptiste-mazas-577219182/).
-# Assistant de decision reglementaire
