@@ -4,7 +4,7 @@
 
 👉 **https://baptistemazas-nutrition.github.io/assistant-reglementaire/**
 
-[![Aperçu de l’assistant réglementaire](https://raw.githubusercontent.com/baptistemazas-nutrition/baptistemazas-nutrition/main/assets/apercu-reglementaire.png)](https://baptistemazas-nutrition.github.io/assistant-reglementaire/)
+![Aperçu](og-image.png)
 
 ## Ce que fait l’outil
 
@@ -31,7 +31,7 @@
 
 ## Confidentialité
 
-La page tient en un seul fichier et tout se passe dans votre navigateur : aucune donnée envoyée, aucun compte, aucun cookie, aucune mesure d’audience, aucune police chargée depuis un service tiers. Vos réponses ne figurent que dans l’adresse de la page, pour le partage ; les étapes cochées restent sur votre appareil.
+Tout se passe dans votre navigateur : aucune donnée envoyée, aucun compte, aucun cookie, aucune mesure d’audience, aucune police chargée depuis un service tiers. Vos réponses ne figurent que dans l’adresse de la page, pour le partage ; les étapes cochées restent sur votre appareil.
 
 ## Sources
 
@@ -60,6 +60,6 @@ Conçu par le Dr Baptiste Mazas, endocrinologie, diabétologie et nutrition.
 
 ## Propriété intellectuelle
 
-© 2026 Baptiste Mazas, tous droits réservés. L’outil en ligne est libre d’utilisation pour qualifier vos projets de recherche. Le code, les textes et le design ne peuvent être ni copiés, ni modifiés, ni redistribués, ni exploités commercialement sans mon accord écrit : voir la [licence](LICENSE). Les polices Archivo et Source Serif 4, intégrées à la page, restent sous licence SIL Open Font License (textes dans le dossier `fonts`).
+© 2026 Baptiste Mazas, tous droits réservés. L’outil en ligne est libre d’utilisation pour qualifier vos projets de recherche. Le code, les textes et le design ne peuvent être ni copiés, ni modifiés, ni redistribués, ni exploités commercialement sans mon accord écrit : voir la [licence](LICENSE). Les polices Archivo et Source Serif 4 restent sous licence SIL Open Font License (dossier `fonts`).
 
 Vous souhaitez développer ce projet avec moi, l’adapter à votre établissement ou obtenir une licence ? Écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/baptiste-mazas-577219182/).
