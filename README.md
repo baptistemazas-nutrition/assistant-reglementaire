@@ -4,6 +4,8 @@
 
 👉 **https://baptistemazas-nutrition.github.io/assistant-reglementaire/**
 
+[![Aperçu de l’assistant réglementaire](https://raw.githubusercontent.com/baptistemazas-nutrition/baptistemazas-nutrition/main/assets/apercu-reglementaire.png)](https://baptistemazas-nutrition.github.io/assistant-reglementaire/)
+
 ## Ce que fait l’outil
 
 - Six rubriques : nature de la recherche, population, origine des données, échantillons biologiques, partenaire extérieur, usage d’une IA.
